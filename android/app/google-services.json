@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "250479309205",
+    "project_id": "bill-splitter-app-50805",
+    "storage_bucket": "bill-splitter-app-50805.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250479309205:android:6159ad29aadfb37bff069c",
+        "android_client_info": {
+          "package_name": "com.example.fawatterr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2m_azKgvML6kaqhKr8CqkT1VjLYGxf8A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
